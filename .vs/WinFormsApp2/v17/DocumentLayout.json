@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kaique.smatos\\source\\repos\\WinFormsApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B15C8A2-B79E-4173-AB59-B3D47E60A325}|WinFormsApp2\\RebecaRodriguesDoulaeFuroHumanizado.csproj|c:\\users\\kaique.smatos\\source\\repos\\winformsapp2\\winformsapp2\\paginadeagendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6B15C8A2-B79E-4173-AB59-B3D47E60A325}|WinFormsApp2\\RebecaRodriguesDoulaeFuroHumanizado.csproj|solutionrelative:winformsapp2\\paginadeagendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaginaDeAgendamento.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kaique.smatos\\source\\repos\\WinFormsApp2\\WinFormsApp2\\PaginaDeAgendamento.cs",
+              "RelativeDocumentMoniker": "WinFormsApp2\\PaginaDeAgendamento.cs",
+              "ToolTip": "C:\\Users\\kaique.smatos\\source\\repos\\WinFormsApp2\\WinFormsApp2\\PaginaDeAgendamento.cs [Design]",
+              "RelativeToolTip": "WinFormsApp2\\PaginaDeAgendamento.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T00:47:57.436Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
